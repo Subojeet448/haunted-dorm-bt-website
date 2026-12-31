@@ -1,4 +1,4 @@
-document.querySelectorAll('.dl').forEach(a=>{a.href='https://www.mediafire.com/file/dd1d558v9fwo2t0/HauntedDormBT..apk/file';a.target='_blank';a.rel='noopener'});
+document.querySelectorAll('.dl').forEach(a=>{a.href='https://www.mediafire.com/file/d3cmwnsqpxinue3/HauntedDormBT_.apk/file';a.target='_blank';a.rel='noopener'});
 let started=false,muted=false;
 const playing=[];
 // Change sounds by replacing the files in assets/sounds
@@ -15,5 +15,6 @@ function setMute(m){muted=m;playing.forEach(a=>a.muted=m);mute.textContent='Soun
 mute.onclick=()=>setMute(!muted);
 document.addEventListener('visibilitychange',()=>{if(started&&document.hidden)setMute(true)});
 onpointermove=onpointerdown=e=>{torch.style.setProperty('--x',e.clientX+'px');torch.style.setProperty('--y',e.clientY+'px')};
+document.querySelector('.cg').src=document.querySelectorAll('.ghosts img')[1].src;
 const io=new IntersectionObserver(l=>l.forEach(e=>e.isIntersecting&&e.target.classList.add('see')),{threshold:.2});
 document.querySelectorAll('.ghosts img').forEach(i=>io.observe(i));
